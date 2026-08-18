@@ -1,1 +1,104 @@
 /* your code */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* THEAD STYLING */
+thead {
+    background-color: #2c5aa0;
+    color: white;
+}
+
+thead tr {
+    height: 50px;
+}
+
+thead th {
+    padding: 15px 20px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    border: none;
+}
+
+/* TBODY STYLING */
+tbody tr {
+    height: 55px;
+    border: none;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #e8e8e8;
+}
+
+tbody td {
+    padding: 15px 20px;
+    text-align: left;
+    font-size: 0.95rem;
+    color: #333;
+    font-weight: 500;
+    border: none;
+}
+
+tbody tr:nth-child(1) td:first-child {
+    border-bottom-left-radius: 0px;
+}
+
+tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 0px;
+}
+
+tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 0px;
+}
+
+@media (max-width: 768px) {
+    table {
+        font-size: 0.85rem;
+    }
+
+    thead th,
+    tbody td {
+        padding: 12px 10px;
+    }
+
+    thead tr {
+        height: auto;
+    }
+
+    tbody tr {
+        height: auto;
+    }
+}
